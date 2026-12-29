@@ -4,19 +4,20 @@
 Building **zero-dependency, local-first, Strict-CSP developer & compliance toolkits** (`TypeScript / Node 24`, `Rust`, `Python / FastAPI`) with **MIT Open Core (`$0` forever)** and transparent one-time commercial Pro Packs via **Polar.sh (Merchant of Record)** — zero telemetry, zero forced cloud sync, zero `$200+/mo` SaaS lock-in.
 
 [![VeriStack Studio Portal](https://img.shields.io/badge/VeriStack%20Studio-Live%20Catalog%20%26%20Demos-0ea5e9?style=for-the-badge)](https://ngrey9.github.io/veristack-studio/)
-[![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-7%20Active%20Servers-8b5cf6?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.NGrey9)
+[![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-8%20Active%20Servers-8b5cf6?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.NGrey9)
 [![Dev.to Engineering Deep-Dives](https://img.shields.io/badge/Dev.to-11%20Verified%20Deep--Dives-0f172a?style=for-the-badge)](https://dev.to/nhan_cua_chung_ta)
 [![Polar.sh Customer Portal](https://img.shields.io/badge/Polar.sh-Licenses%20%26%20Receipts-10b981?style=for-the-badge)](https://polar.sh/ngrey9-studio/portal)
 [![Upwork B2B Engineering](https://img.shields.io/badge/Upwork-Fixed--Price%20B2B%20Sprints-14a800?style=for-the-badge)](https://www.upwork.com/freelancers/~01cf418859265ced48)
 
 ---
 
-## Featured Open-Core Toolkits (13 Lines · 31 Live Polar.sh Checkouts)
+## Featured Open-Core Toolkits (14 Lines · 34 Live Polar.sh Checkouts)
 
 Every browser workbench below runs **100% offline in your browser** under Strict CSP (`connect-src 'none'`, `0` external CDNs, `0` telemetry).
 
 | Toolkit | Problem Solved | Live Offline Demo (`200 OK`) | MIT Repo | One-Time Pro Pack (Polar.sh USD) |
 | :--- | :--- | :---: | :---: | :--- |
+| **RowFence** | **PostgreSQL & Supabase RLS Policy Auditor (12 Rules)**, 4×4 Multi-Tenant Access Matrix, Auto-Fix SQL & pgTAP Generator + `stdio` MCP | [Workbench](https://ngrey9.github.io/rowfence/) | [`rowfence`](https://github.com/NGrey9/rowfence) | [Solo `$9`](https://buy.polar.sh/polar_cl_OVNEGzC96d6FzcPV8SMUrbC2HaRVMhDSrXB7L2Rpz8g) · [Agency `$19`](https://buy.polar.sh/polar_cl_X941p5Y3WvmzkG0mow3hwUTpqdRVya0BnrQSc0FRfWF) · [Team `$39`](https://buy.polar.sh/polar_cl_RpetNsleWCiEJzyfABqnu1jQrxXwTN5oM3pLE2R9dO5) |
 | **HookGuard** | **Local Webhook Signature Verifier (7 Schemes)**, `O(n)` Static Handler Security Auditor (SARIF 2.1.0), Loopback Chaos Runner & `stdio` MCP | [Workbench](https://ngrey9.github.io/hookguard/) | [`hookguard`](https://github.com/NGrey9/hookguard) | [Solo `$9`](https://buy.polar.sh/polar_cl_SCZ6ZLmC8eRfGQ1fe49DccxICfYUJ3kukCEWi1QSbQL) · [Agency `$19`](https://buy.polar.sh/polar_cl_duoVpgA2BjqWziYoAp2i1WjfDuYfGk7MzcrnY4VG8y6) · [Team `$39`](https://buy.polar.sh/polar_cl_uolJvjcmuBO3twa6qvjjBTvs0hTohrnmh8tFA1wk5xr) |
 | **PinFence** | **Local MCP Tool-Poisoning Scanner**, Unicode Tag-Block (`U+E0000..U+E007F`) & BiDi decoder, SARIF 2.1.0 & SHA-256 `mcp.lock.json` rug-pull verifier | [Workbench](https://ngrey9.github.io/pinfence/) | [`pinfence`](https://github.com/NGrey9/pinfence) | [Solo `$9`](https://buy.polar.sh/polar_cl_6ZsPAeTxdSxqlsDZQqka8SQj1VO5V72cKOlgd416v9F) · [Agency `$19`](https://buy.polar.sh/polar_cl_spwlOO7c9KykPiw5nZLE6nKPKWGZaZMRt8OFu174XQh) · [SecOps `$39`](https://buy.polar.sh/polar_cl_bnJicFLUUQ6pU6x7XEK1E60Vbh9ctMMj5alEP2Hudxb) |
 | **BurnClamp** | **Local BYOK AI Agent & MCP FinOps** circuit breaker, `tools/list` bloat X-Ray & 5-min cache-TTL guard | [Studio](https://ngrey9.github.io/burnclamp/) | [`burnclamp`](https://github.com/NGrey9/burnclamp) | [Solo `$9`](https://buy.polar.sh/polar_cl_pU3ngu6wN1TKhyR8FjNNkXLnlZWBPOpqKQ74B48V3yM) · [Agency `$19`](https://buy.polar.sh/polar_cl_Q3N77m9KDWeIUmbHWWhPd9IZoivWlhNEWR94H0sZx3h) · [Team `$39`](https://buy.polar.sh/polar_cl_ip6Q4liImTa6AukpEtmfyLCRT2JBkiQ6raHj50oRIyj) |
@@ -33,10 +34,11 @@ Every browser workbench below runs **100% offline in your browser** under Strict
 
 ---
 
-## Official Model Context Protocol Registry — 7 Active Servers (`stdio`, Non-Root Alpine OCI)
+## Official Model Context Protocol Registry — 8 Active Servers (`stdio`, Non-Root Alpine OCI)
 
-All 7 MIT servers below are published via GitHub Actions OIDC (`io.github.NGrey9/*`) with public multi-arch GHCR OCI images (`--network none` ready) and discoverable via [`veristack-studio/.well-known/ai-catalog.json`](https://ngrey9.github.io/veristack-studio/.well-known/ai-catalog.json):
+All 8 MIT servers below are published via GitHub Actions OIDC (`io.github.NGrey9/*`) with public multi-arch GHCR OCI images (`--network none` ready) and discoverable via [`veristack-studio/.well-known/ai-catalog.json`](https://ngrey9.github.io/veristack-studio/.well-known/ai-catalog.json):
 
+- **`io.github.NGrey9/rowfence`** (`v1.0.0`, `ghcr.io/ngrey9/rowfence:v1.0.0`) — Local PostgreSQL & Supabase RLS auditor, multi-tenant access matrix simulator & pgTAP generator
 - **`io.github.NGrey9/hookguard`** (`v1.0.0`, `ghcr.io/ngrey9/hookguard:v1.0.0`) — Local webhook signature verifier (7 schemes), static handler security auditor & loopback chaos planner
 - **`io.github.NGrey9/pinfence`** (`v1.0.0`, `ghcr.io/ngrey9/pinfence:v1.0.0`) — MCP tool-poisoning scanner, Unicode Tag-Block/BiDi decoder & SHA-256 `mcp.lock.json` rug-pull verifier
 - **`io.github.NGrey9/burnclamp`** (`v1.0.0`, `ghcr.io/ngrey9/burnclamp:v1.0.0`) — Local AI agent & MCP FinOps circuit-breaker, context-bloat X-Ray & BigInt ledger
