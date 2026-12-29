@@ -1,5 +1,46 @@
+# Hi, I'm Nguyen Thanh Nhan (`NGrey9`) — Founder of VeriStack Studio
 
+**Independent Systems, FinOps, Compliance & AI Agent Security Engineer (Vietnam · UTC+07:00)**  
+Building **zero-dependency, local-first, Strict-CSP developer & compliance toolkits** (`TypeScript / Node 24`, `Rust`, `Python / FastAPI`) with **MIT Open Core (`$0` forever)** and transparent one-time commercial Pro Packs via **Polar.sh (Merchant of Record)** — zero telemetry, zero forced cloud sync, zero `$200+/mo` SaaS lock-in.
 
-[![](https://raw.githubusercontent.com/NGrey9/NGrey9/master/profile-summary-card-output/darcula/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/NGrey9/NGrey9/master/profile-summary-card-output/darcula/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/NGrey9/NGrey9/master/profile-summary-card-output/darcula/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/NGrey9/NGrey9/master/profile-summary-card-output/darcula/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/NGrey9/NGrey9/master/profile-summary-card-output/darcula/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![VeriStack Studio Portal](https://img.shields.io/badge/VeriStack%20Studio-Live%20Catalog%20%26%20Demos-0ea5e9?style=for-the-badge)](https://ngrey9.github.io/veristack-studio/)
+[![Dev.to Engineering Deep-Dives](https://img.shields.io/badge/Dev.to-11%20Verified%20Deep--Dives-0f172a?style=for-the-badge)](https://dev.to/nhan_cua_chung_ta)
+[![Polar.sh Customer Portal](https://img.shields.io/badge/Polar.sh-Licenses%20%26%20Receipts-10b981?style=for-the-badge)](https://polar.sh/ngrey9-studio/portal)
+[![Upwork B2B Engineering](https://img.shields.io/badge/Upwork-Fixed--Price%20B2B%20Sprints-14a800?style=for-the-badge)](https://www.upwork.com/freelancers/~01cf418859265ced48)
+
+---
+
+## Featured Open-Core Toolkits (Live Zero-Install Browser Demos + Polar.sh Pro Packs)
+
+Every browser workbench below runs **100% offline in your browser** under Strict CSP (`connect-src 'none'`, `0` external CDNs, `0` telemetry).
+
+| Toolkit | Problem Solved | Live Offline Demo (`200 OK`) | MIT Repo | One-Time Pro Pack (Polar.sh USD) |
+| :--- | :--- | :---: | :---: | :--- |
+| **DataExit Kit** | **EU Data Act Art. 29 (`12 Jan 2027`)** cloud egress `BigInt` auditor, CLI, MCP & n8n | [Workbench](https://ngrey9.github.io/dataexit-eu-act/) | [`dataexit-eu-act`](https://github.com/NGrey9/dataexit-eu-act) | [Solo `$79`](https://buy.polar.sh/polar_cl_vV6KFNoYWvdGcXVqilNfCjnJLKrsZ8iwToqFd4Xbio5) · [Enterprise `$199`](https://buy.polar.sh/polar_cl_OsI3n70CNoIne0ShKTEuTAY51c4GJRxbO7FWF4e6LQK) |
+| **CRAGuard** | **EU CRA Art. 14** 0-crate Rust CLI, CycloneDX 1.6, OpenVEX v0.2.0 & 24h ENISA Hub | [Studio](https://ngrey9.github.io/craguard/) | [`craguard`](https://github.com/NGrey9/craguard) | [Indie `$49`](https://buy.polar.sh/polar_cl_rkZydixJXerDisAccHGmJJnWnSppFGsuSI5vt4eA1JU) · [Team CI `$149`](https://buy.polar.sh/polar_cl_EspE4Y0w5jDkROFKunZtbQCoq6T9cqrluxIjs0kPsHI) |
+| **EUFlow E-Invoice** | **Germany 2027 EN 16931** XRechnung 3.0.2, ZUGFeRD 2.3 PDF/A-3B, GoBD WAL & DATEV | [Workbench](https://ngrey9.github.io/euflow-einvoice/) | [`euflow-einvoice`](https://github.com/NGrey9/euflow-einvoice) | [Solo `$49`](https://buy.polar.sh/polar_cl_Ecg7jBMaMuCuO8c88FbUi8gv3fRfF7Ih168TK2LUhVG) · [Team/ERP `$149`](https://buy.polar.sh/polar_cl_hSkScguYzT1T7E9G771Du2MqtoK9DiWVBnffI1geyzY) |
+| **RunnerFuse** | **AI-Agent GitHub Actions CI Loop** circuit breaker & `BigInt` micro-cent FinOps ledger | [Analyzer](https://ngrey9.github.io/runnerfuse/) | [`runnerfuse`](https://github.com/NGrey9/runnerfuse) | [Indie `$39`](https://buy.polar.sh/polar_cl_GgOPdjmB2jJVqeBFtTG6yPl75nRbScQDl8KXu2HGcKp) · [Team Org `$129`](https://buy.polar.sh/polar_cl_mQYGjLkcAirzHpv16nnM7lzfBu2PnouGH9Xx44cfo2W) |
+| **CertCliff 2027** | **100-Day TLS Cliff (`15 Mar 2027`)** CA/B SC-081v3 & Chrome 164 CA distrust scanner | [Workbench](https://ngrey9.github.io/certcliff-2027/) | [`certcliff-2027`](https://github.com/NGrey9/certcliff-2027) | [Indie `$39`](https://buy.polar.sh/polar_cl_MEMuHSn6WPp6FbUtZcr0HiwLJ9Tx3j2Ts3VmF4XzAHy) · [Team CI `$129`](https://buy.polar.sh/polar_cl_6Gcbn4eWT1eNlTLQfqzgjVDH1lkpUSIHwB7PO0ttGcM) |
+| **BugSnap MCP** | **Zero-Leak Chrome MV3 + stdio MCP** browser bug capture with 3-layer PII/secret scrubbing | [Inspector](https://ngrey9.github.io/bugsnap-mcp/) | [`bugsnap-mcp`](https://github.com/NGrey9/bugsnap-mcp) | [Indie `$29`](https://buy.polar.sh/polar_cl_R7ydcgNGEYVaz7Nscma25HeWdJer3rkWaJkJS46xwpr) · [Team `$99`](https://buy.polar.sh/polar_cl_G49aQu90RoCFnpbTjUOqicAmTomKp1UQoyTC33DkfoQ) |
+| **ReqMCP Studio** | **Git-Native API, OpenAPI Diff & MCP Inspector** for VS Code, Cursor, VSCodium & WSL | [Playground](https://ngrey9.github.io/reqmcp-studio/) | [`reqmcp-studio`](https://github.com/NGrey9/reqmcp-studio) | [Indie `$29`](https://buy.polar.sh/polar_cl_h5maDK7K2JyWm8ktN55I0OWttdWpZ0AmDSzwc0XtGQt) · [Team CI `$49/yr`](https://buy.polar.sh/polar_cl_TtNUjskS84qjLJT0QkDkOc2zecuk8UCSAyBel0FlSPy) |
+| **VaultShield** | **Local-First Obsidian Secret & PII DLP** (Luhn PAN, MOD-97 IBAN, JWT, PEM + CLI) | [Redactor](https://ngrey9.github.io/obsidian-vaultshield/) | [`obsidian-vaultshield`](https://github.com/NGrey9/obsidian-vaultshield) | [Solo `$24`](https://buy.polar.sh/polar_cl_R03T6zzlREf8CQoz9aMsKToWfpHrIcNnqFak44UNwpH) · [Team `$49`](https://buy.polar.sh/polar_cl_soDAz1LrPLMdegwSv8tk5uU4MRdhrdRj1s2LY0YdeAe) |
+| **MCPKit Pro** | **Hardened OAuth 2.1 (RFC 9728) + 15-Vector SSRF** dual-transport MCP starter kit (`0` deps) | [Benchmarks](https://ngrey9.github.io/mcpkit-pro/) | [`mcpkit-pro`](https://github.com/NGrey9/mcpkit-pro) | [Solo `$79`](https://buy.polar.sh/polar_cl_0mHchsCblpdbS93PtJCSiXGApQB9sij3iiEE23Hc6Et) · [Agency `$199`](https://buy.polar.sh/polar_cl_xk6mV8sTK3shHiafTZmJAnRYEUAjFXegHNi6H2O7gVL) |
+| **TagPulse** | **GA4 Consent Mode v2 (`gcs`/`gcd`) & ROAS** Chrome MV3 + Playwright CI auditor | [Workbench](https://ngrey9.github.io/tagpulse/) | [`tagpulse`](https://github.com/NGrey9/tagpulse) | [Indie `$49`](https://buy.polar.sh/polar_cl_yLtimau3JayAkoPGq2BPqwxjpGMI7pCitlBWC2eZezF) · [Agency `$149`](https://buy.polar.sh/polar_cl_PBHQyF7ZSez45sKAUj06dDtk0m89eWWzRX3ok1ukK6J) |
+
+---
+
+## Featured Community & Ecosystem Listings (Merged)
+
+- **FinOps & Cloud Cost MCP:** Listed in [`gregoire-costory/awesome-agentic-finops`](https://github.com/gregoire-costory/awesome-agentic-finops/pull/69) & [`OptimNow/finops-mcp-resources`](https://github.com/OptimNow/finops-mcp-resources/pull/27) (*DataExit Kit*)
+- **MCP Ecosystem:** Listed in [`TensorBlock/awesome-mcp-servers`](https://github.com/TensorBlock/awesome-mcp-servers/pull/12907) (*DataExit Kit*, *CertCliff 2027* `#12906`, *BugSnap MCP* `#12904`)
+- **Open Agentic Web:** Merged into [`cognizant-ai-labs/agentic-web`](https://github.com/cognizant-ai-labs/agentic-web/pull/435) (*EUComplianceMesh — Federated EUFlow × CRAGuard*)
+
+---
+
+## Fixed-Price B2B Engineering & Contact
+
+Need a fixed-price **EU Data Act / CRA / XRechnung compliance rollout**, **hardened OAuth 2.1 MCP server**, **CI FinOps guard**, or **Twilio ConversationRelay Voice AI agent** (`100%` client IP ownership, 14-day bug-fix warranty)?
+
+- **Full Interactive Studio Catalog & Scope Estimator:** [https://ngrey9.github.io/veristack-studio/](https://ngrey9.github.io/veristack-studio/)
+- **Upwork Fixed-Price Project Catalog (`$950–$18,000`):** [upwork.com/freelancers/~01cf418859265ced48](https://www.upwork.com/freelancers/~01cf418859265ced48)
+- **Direct Email:** `nguyennhanqng123@gmail.com` · **Customer Licenses & Invoices:** [polar.sh/ngrey9-studio/portal](https://polar.sh/ngrey9-studio/portal)
